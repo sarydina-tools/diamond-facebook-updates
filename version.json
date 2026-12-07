@@ -1,9 +1,10 @@
 {
-  "version": "0.0.2",
-  "released": "2026-12-05",
+  "version": "0.0.3",
+  "released": "2026-12-07",
   "notes": [
-    "First public release"
+    "New badge when an update is available",
+    "Fixed start-up freeze and window height"
   ],
-  "download_url": "https://github.com/sarydina-tools/diamond-facebook-updates/releases/download/v0.0.2/DiamondFacebook_Setup_v0.0.2.exe",
-  "sha256": "df45668cd1e000573386f3265c7444cdc22b92a438b4351b885b2f3867fd493f"
+  "download_url": "https://github.com/sarydina-tools/diamond-facebook-updates/releases/download/v0.0.3/DiamondFacebook_Setup_v0.0.3.exe",
+  "sha256": "d037a12e9f03470b192173193c2b998b212fe731a80df60399c07a63ccf9a84f"
 }
